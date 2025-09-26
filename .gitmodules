@@ -1,0 +1,6 @@
+[submodule "users-repository"]
+	path = users-repository
+	url = https://github.com/ncabalcullen/users-repository.git
+[submodule "product-repository"]
+	path = product-repository
+	url = https://github.com/ncabalcullen/product-repository.git
